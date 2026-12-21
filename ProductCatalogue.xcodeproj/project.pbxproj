@@ -14,6 +14,8 @@
 		3C128E9930D97ACA006A9B52 /* APIEndpointTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128E9830D97ACA006A9B52 /* APIEndpointTests.swift */; };
 		3C128E9B30D97AEC006A9B52 /* URLSessionAPIClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128E9A30D97AEC006A9B52 /* URLSessionAPIClientTests.swift */; };
 		3C128E9D30D97CBC006A9B52 /* NetworkErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128E9C30D97CBC006A9B52 /* NetworkErrorTests.swift */; };
+		3C128EA030D991F6006A9B52 /* ProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128E9F30D991F6006A9B52 /* ProductRepository.swift */; };
+		3C128EA330D993E6006A9B52 /* RemoteProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EA230D993E6006A9B52 /* RemoteProductRepository.swift */; };
 		3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */; };
 		3C66B05D30D957AE00593F76 /* ProducPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05C30D957AE00593F76 /* ProducPageTests.swift */; };
 		3C66B05F30D9590200593F76 /* ReviewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05E30D9590200593F76 /* ReviewModelTests.swift */; };
@@ -62,6 +64,8 @@
 		3C128E9830D97ACA006A9B52 /* APIEndpointTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIEndpointTests.swift; sourceTree = "<group>"; };
 		3C128E9A30D97AEC006A9B52 /* URLSessionAPIClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = URLSessionAPIClientTests.swift; sourceTree = "<group>"; };
 		3C128E9C30D97CBC006A9B52 /* NetworkErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkErrorTests.swift; sourceTree = "<group>"; };
+		3C128E9F30D991F6006A9B52 /* ProductRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRepository.swift; sourceTree = "<group>"; };
+		3C128EA230D993E6006A9B52 /* RemoteProductRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteProductRepository.swift; sourceTree = "<group>"; };
 		3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductMapperTests.swift; sourceTree = "<group>"; };
 		3C66B05C30D957AE00593F76 /* ProducPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProducPageTests.swift; sourceTree = "<group>"; };
 		3C66B05E30D9590200593F76 /* ReviewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModelTests.swift; sourceTree = "<group>"; };
@@ -142,9 +146,26 @@
 			path = Networking;
 			sourceTree = "<group>";
 		};
+		3C128E9E30D991B1006A9B52 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				3C128E9F30D991F6006A9B52 /* ProductRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		3C128EA130D993BF006A9B52 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				3C128EA230D993E6006A9B52 /* RemoteProductRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
 		3C81644030D931610010B078 /* Domain */ = {
 			isa = PBXGroup;
 			children = (
+				3C128E9E30D991B1006A9B52 /* Repositories */,
 				3C81644230D931840010B078 /* Models */,
 			);
 			path = Domain;
@@ -153,6 +174,7 @@
 		3C81644130D931690010B078 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				3C128EA130D993BF006A9B52 /* Repositories */,
 				3C81644930D931D50010B078 /* DTOs */,
 			);
 			path = Data;
@@ -411,8 +433,10 @@
 				3C81644C30D931F10010B078 /* ProductDTO.swift in Sources */,
 				3C81644630D931B10010B078 /* ProductPage.swift in Sources */,
 				3C81644430D9319A0010B078 /* Product.swift in Sources */,
+				3C128EA030D991F6006A9B52 /* ProductRepository.swift in Sources */,
 				3C128E9030D97A5A006A9B52 /* NetworkError.swift in Sources */,
 				3C128E9430D97A7F006A9B52 /* APIClient.swift in Sources */,
+				3C128EA330D993E6006A9B52 /* RemoteProductRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
