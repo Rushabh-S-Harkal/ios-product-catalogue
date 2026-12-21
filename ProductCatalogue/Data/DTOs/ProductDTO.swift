@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct ProductDTO: Decodable {
+struct ProductDTO: Decodable,Sendable {
     let id: Int
     let title:String
     let price:Double
