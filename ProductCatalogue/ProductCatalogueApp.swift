@@ -9,9 +9,19 @@ import SwiftUI
 
 @main
 struct ProductCatalogueApp: App {
+    
+    private let repository: any ProductRepository
+    
+    init() {
+        
+        let apiClient = URLSessionAPIClient()
+        
+        repository = RemoteProductRepository(apiClient:apiClient)
+        
+    }
     var body: some Scene {
         WindowGroup {
-            ContentView()
+           productListView(repository: repository)
         }
     }
 }
