@@ -3,7 +3,7 @@
 //  ProductCatalogue
 //
 //  Created by Anushree_Aarshabh on 21/12/26.
-//
+// ProductCatalogue
 
 import SwiftUI
 
