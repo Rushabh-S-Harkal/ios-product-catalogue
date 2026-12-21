@@ -16,6 +16,8 @@
 		3C128E9D30D97CBC006A9B52 /* NetworkErrorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128E9C30D97CBC006A9B52 /* NetworkErrorTests.swift */; };
 		3C128EA030D991F6006A9B52 /* ProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128E9F30D991F6006A9B52 /* ProductRepository.swift */; };
 		3C128EA330D993E6006A9B52 /* RemoteProductRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EA230D993E6006A9B52 /* RemoteProductRepository.swift */; };
+		3C128EA730D997A1006A9B52 /* ProductListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EA630D997A1006A9B52 /* ProductListViewModel.swift */; };
+		3C128EA930D997CD006A9B52 /* ProductListState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EA830D997CD006A9B52 /* ProductListState.swift */; };
 		3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */; };
 		3C66B05D30D957AE00593F76 /* ProducPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05C30D957AE00593F76 /* ProducPageTests.swift */; };
 		3C66B05F30D9590200593F76 /* ReviewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05E30D9590200593F76 /* ReviewModelTests.swift */; };
@@ -66,6 +68,8 @@
 		3C128E9C30D97CBC006A9B52 /* NetworkErrorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkErrorTests.swift; sourceTree = "<group>"; };
 		3C128E9F30D991F6006A9B52 /* ProductRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRepository.swift; sourceTree = "<group>"; };
 		3C128EA230D993E6006A9B52 /* RemoteProductRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteProductRepository.swift; sourceTree = "<group>"; };
+		3C128EA630D997A1006A9B52 /* ProductListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListViewModel.swift; sourceTree = "<group>"; };
+		3C128EA830D997CD006A9B52 /* ProductListState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListState.swift; sourceTree = "<group>"; };
 		3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductMapperTests.swift; sourceTree = "<group>"; };
 		3C66B05C30D957AE00593F76 /* ProducPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProducPageTests.swift; sourceTree = "<group>"; };
 		3C66B05E30D9590200593F76 /* ReviewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModelTests.swift; sourceTree = "<group>"; };
@@ -162,6 +166,23 @@
 			path = Repositories;
 			sourceTree = "<group>";
 		};
+		3C128EA430D99779006A9B52 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				3C128EA530D99787006A9B52 /* ProductList */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		3C128EA530D99787006A9B52 /* ProductList */ = {
+			isa = PBXGroup;
+			children = (
+				3C128EA630D997A1006A9B52 /* ProductListViewModel.swift */,
+				3C128EA830D997CD006A9B52 /* ProductListState.swift */,
+			);
+			path = ProductList;
+			sourceTree = "<group>";
+		};
 		3C81644030D931610010B078 /* Domain */ = {
 			isa = PBXGroup;
 			children = (
@@ -252,6 +273,7 @@
 		3CCA508830D9185E0014F7D3 /* ProductCatalogue */ = {
 			isa = PBXGroup;
 			children = (
+				3C128EA430D99779006A9B52 /* Features */,
 				3C128E8D30D97A28006A9B52 /* Core */,
 				3C81644130D931690010B078 /* Data */,
 				3C81644030D931610010B078 /* Domain */,
@@ -435,7 +457,9 @@
 				3C81644430D9319A0010B078 /* Product.swift in Sources */,
 				3C128EA030D991F6006A9B52 /* ProductRepository.swift in Sources */,
 				3C128E9030D97A5A006A9B52 /* NetworkError.swift in Sources */,
+				3C128EA930D997CD006A9B52 /* ProductListState.swift in Sources */,
 				3C128E9430D97A7F006A9B52 /* APIClient.swift in Sources */,
+				3C128EA730D997A1006A9B52 /* ProductListViewModel.swift in Sources */,
 				3C128EA330D993E6006A9B52 /* RemoteProductRepository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
