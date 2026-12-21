@@ -10,6 +10,6 @@ import Foundation
 struct ProductPage:Equatable,Sendable {
     let products: [Product]
     let total: Int
-    let Skip: Int
+    let skip: Int
     let limit: Int
 }

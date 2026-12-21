@@ -32,8 +32,8 @@ struct productListView: View {
                     
                 case .error(let message):
                     
-                  errorView(message:message)
-                
+                    errorView(message:message)
+                    
                 }
             }
             
@@ -48,14 +48,58 @@ struct productListView: View {
     
     
     private var productList: some View {
-        
-        List(viewmodel.products ) { product in
-            
-            ProductRowView(product: product)
-            
+
+        List {
+
+            ForEach(viewmodel.products) { product in
+
+                ProductRowView(product: product)
+                    .onAppear {
+                        Task {
+                            await viewmodel.loadMoreIfNeeded(
+                                currentProduct: product
+                            )
+                        }
+                    }
+            }
+
+            switch viewmodel.paginationState {
+
+            case .loading:
+
+                HStack {
+                    Spacer()
+
+                    ProgressView("Loading more...")
+
+                    Spacer()
+                }
+
+            case .error(let message):
+
+                VStack(spacing: 8) {
+
+                    Text(message)
+                        .font(.caption)
+                        .foregroundColor(.red)
+
+                    Button("Retry") {
+                        Task {
+                            await viewmodel.retryPagination()
+                        }
+                    }
+                    .buttonStyle(.bordered)
+                }
+                .frame(maxWidth: .infinity)
+
+            case .idle, .finished:
+
+                EmptyView()
+            }
         }
         .listStyle(.plain)
     }
+
     
     private var emptyView: some View {
         VStack(spacing: 12) {

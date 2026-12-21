@@ -20,7 +20,7 @@ enum APIEndpoint {
     )
     
     private var baseUrl: String {
-        "https://dummyjson` `com"
+        "https://dummyjson.com"
     }
     
     private var path: String {
