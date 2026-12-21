@@ -47,6 +47,6 @@ extension ProductListResponseDTO {
         let domainProducts = products.map{
             $0.toDomain()
         }
-        return ProductPage(products: domainProducts, total: total, Skip: skip, limit: limit)
+        return ProductPage(products: domainProducts, total: total, skip: skip, limit: limit)
     }
 }

@@ -18,7 +18,7 @@ final class RemoteProductRepository : ProductRepository{
             .products(
                 limit: limit,
                 skip: skip,
-                delay: nil
+                delay: 2000
             ),
             as: ProductListResponseDTO.self
         )
