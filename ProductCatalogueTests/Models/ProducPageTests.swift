@@ -13,7 +13,7 @@ final class ProductPageTests: XCTestCase {
     func testProductPageCreation() {
         let product = Product(id: 1, title: "iPhone", price: 877777, rating: 5, thumbnail: nil, description: nil, image: [], reviews: [])
         
-        let page = ProductPage(products: [product], total: 100, Skip: 0, limit: 20)
+        let page = ProductPage(products: [product], total: 100, skip: 0, limit: 20)
         
         XCTAssertEqual(page.products.count,1 )
         XCTAssertEqual(page.products.first?.id, 1)
