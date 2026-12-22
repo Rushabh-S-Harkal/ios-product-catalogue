@@ -9,8 +9,11 @@ import Foundation
 import SwiftUI
 struct productListView: View {
     @StateObject private var viewmodel : ProductListViewModel
+    private let repository: any ProductRepository
     
     init(repository: any ProductRepository){
+        self.repository = repository
+        
         _viewmodel = StateObject(wrappedValue: ProductListViewModel(repository: repository))
     }
     
@@ -53,14 +56,18 @@ struct productListView: View {
 
             ForEach(viewmodel.products) { product in
 
-                ProductRowView(product: product)
-                    .onAppear {
-                        Task {
-                            await viewmodel.loadMoreIfNeeded(
-                                currentProduct: product
-                            )
-                        }
+                NavigationLink {
+                    ProductDetailView(productID: product.id, repository: repository)
+                } label: {
+                    ProductRowView(product: product)
+                }
+                .onAppear {
+                    Task {
+                        await viewmodel.loadMoreIfNeeded(
+                            currentProduct: product
+                        )
                     }
+                }
             }
 
             switch viewmodel.paginationState {

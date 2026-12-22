@@ -21,6 +21,12 @@
 		3C128EAB30D99C7B006A9B52 /* ProductRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EAA30D99C7B006A9B52 /* ProductRowView.swift */; };
 		3C128EAD30D99F92006A9B52 /* ProductListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EAC30D99F92006A9B52 /* ProductListView.swift */; };
 		3C128EAF30D9B013006A9B52 /* PaginationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C128EAE30D9B013006A9B52 /* PaginationState.swift */; };
+		3C15851F30DA7E870041B4B7 /* ProductDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15851E30DA7E870041B4B7 /* ProductDetailView.swift */; };
+		3C15852130DA7E9F0041B4B7 /* ProductDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852030DA7E9F0041B4B7 /* ProductDetailViewModel.swift */; };
+		3C15852330DA7EB30041B4B7 /* ProductDetailState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852230DA7EB30041B4B7 /* ProductDetailState.swift */; };
+		3C15852530DA7ED00041B4B7 /* ProductImageCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852430DA7ED00041B4B7 /* ProductImageCarousel.swift */; };
+		3C15852730DA7EE00041B4B7 /* ProductReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852630DA7EE00041B4B7 /* ProductReviewView.swift */; };
+		3C15852930DA80CD0041B4B7 /* ProductDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */; };
 		3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */; };
 		3C66B05D30D957AE00593F76 /* ProducPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05C30D957AE00593F76 /* ProducPageTests.swift */; };
 		3C66B05F30D9590200593F76 /* ReviewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05E30D9590200593F76 /* ReviewModelTests.swift */; };
@@ -76,6 +82,12 @@
 		3C128EAA30D99C7B006A9B52 /* ProductRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRowView.swift; sourceTree = "<group>"; };
 		3C128EAC30D99F92006A9B52 /* ProductListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListView.swift; sourceTree = "<group>"; };
 		3C128EAE30D9B013006A9B52 /* PaginationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaginationState.swift; sourceTree = "<group>"; };
+		3C15851E30DA7E870041B4B7 /* ProductDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailView.swift; sourceTree = "<group>"; };
+		3C15852030DA7E9F0041B4B7 /* ProductDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewModel.swift; sourceTree = "<group>"; };
+		3C15852230DA7EB30041B4B7 /* ProductDetailState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailState.swift; sourceTree = "<group>"; };
+		3C15852430DA7ED00041B4B7 /* ProductImageCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductImageCarousel.swift; sourceTree = "<group>"; };
+		3C15852630DA7EE00041B4B7 /* ProductReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductReviewView.swift; sourceTree = "<group>"; };
+		3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewModelTests.swift; sourceTree = "<group>"; };
 		3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductMapperTests.swift; sourceTree = "<group>"; };
 		3C66B05C30D957AE00593F76 /* ProducPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProducPageTests.swift; sourceTree = "<group>"; };
 		3C66B05E30D9590200593F76 /* ReviewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModelTests.swift; sourceTree = "<group>"; };
@@ -175,6 +187,7 @@
 		3C128EA430D99779006A9B52 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				3C15851C30DA7E600041B4B7 /* ProductDetails */,
 				3C128EA530D99787006A9B52 /* ProductList */,
 			);
 			path = Features;
@@ -190,6 +203,18 @@
 				3C128EAE30D9B013006A9B52 /* PaginationState.swift */,
 			);
 			path = ProductList;
+			sourceTree = "<group>";
+		};
+		3C15851C30DA7E600041B4B7 /* ProductDetails */ = {
+			isa = PBXGroup;
+			children = (
+				3C15851E30DA7E870041B4B7 /* ProductDetailView.swift */,
+				3C15852030DA7E9F0041B4B7 /* ProductDetailViewModel.swift */,
+				3C15852230DA7EB30041B4B7 /* ProductDetailState.swift */,
+				3C15852430DA7ED00041B4B7 /* ProductImageCarousel.swift */,
+				3C15852630DA7EE00041B4B7 /* ProductReviewView.swift */,
+			);
+			path = ProductDetails;
 			sourceTree = "<group>";
 		};
 		3C81644030D931610010B078 /* Domain */ = {
@@ -245,6 +270,7 @@
 				3C81645530D933290010B078 /* ProductModelTests.swift */,
 				3C66B05C30D957AE00593F76 /* ProducPageTests.swift */,
 				3C66B05E30D9590200593F76 /* ReviewModelTests.swift */,
+				3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -456,11 +482,16 @@
 				3C81644830D931C20010B078 /* Review.swift in Sources */,
 				3C128E9230D97A70006A9B52 /* APIEndpoint.swift in Sources */,
 				3C128E9630D97A9E006A9B52 /* URLSessionAPIClient.swift in Sources */,
+				3C15852330DA7EB30041B4B7 /* ProductDetailState.swift in Sources */,
+				3C15852730DA7EE00041B4B7 /* ProductReviewView.swift in Sources */,
 				3C81644E30D932130010B078 /* ProductListResponseDTO.swift in Sources */,
 				3C81645330D932520010B078 /* ProductMapper.swift in Sources */,
+				3C15852130DA7E9F0041B4B7 /* ProductDetailViewModel.swift in Sources */,
+				3C15852530DA7ED00041B4B7 /* ProductImageCarousel.swift in Sources */,
 				3CCA508C30D9185E0014F7D3 /* ContentView.swift in Sources */,
 				3C81645030D9322A0010B078 /* ReviewDTO.swift in Sources */,
 				3CCA508A30D9185E0014F7D3 /* ProductCatalogueApp.swift in Sources */,
+				3C15851F30DA7E870041B4B7 /* ProductDetailView.swift in Sources */,
 				3C81644C30D931F10010B078 /* ProductDTO.swift in Sources */,
 				3C81644630D931B10010B078 /* ProductPage.swift in Sources */,
 				3C81644430D9319A0010B078 /* Product.swift in Sources */,
@@ -485,6 +516,7 @@
 				3C128E9D30D97CBC006A9B52 /* NetworkErrorTests.swift in Sources */,
 				3C128E9B30D97AEC006A9B52 /* URLSessionAPIClientTests.swift in Sources */,
 				3C66B05D30D957AE00593F76 /* ProducPageTests.swift in Sources */,
+				3C15852930DA80CD0041B4B7 /* ProductDetailViewModelTests.swift in Sources */,
 				3C128E9930D97ACA006A9B52 /* APIEndpointTests.swift in Sources */,
 				3C81645630D933290010B078 /* ProductModelTests.swift in Sources */,
 				3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */,
