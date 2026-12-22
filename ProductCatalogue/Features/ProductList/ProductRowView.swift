@@ -54,13 +54,16 @@ struct ProductRowView: View{
                     .font(.subheadline)
                     .foregroundColor(.secondary)
             }
+            Spacer(minLength: 8)
             
             HStack(spacing: 4) {
                 Image(systemName: "star.fill")
                     .foregroundColor(.yellow)
                 
                 Text(product.rating,format: .number.precision(.fractionLength(1))).font(.caption)
+                
             }
+            .frame(width: 55, alignment: .trailing)
         }
         
         Spacer(minLength: 8)

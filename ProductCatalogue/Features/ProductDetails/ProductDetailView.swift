@@ -17,7 +17,7 @@ struct ProductDetailView: View {
         _viewModel = StateObject(
             wrappedValue: ProductDetailViewModel (
                 productID: productID,
-        repository: repository
+                repository: repository
             )
         )
     }
@@ -25,7 +25,7 @@ struct ProductDetailView: View {
     var body: some View{
         
         Group {
-         
+            
             switch viewModel.state {
                 
             case .idle, .loading:
@@ -57,43 +57,49 @@ struct ProductDetailView: View {
     }
     
     private func productCreation(_ product: Product) -> some View {
-        ScrollView{
+
+        let productImages: [URL] = product.image.isEmpty
+            ? (product.thumbnail.map { [$0] } ?? [])
+            : product.image
+
+        return ScrollView {
             VStack(alignment: .leading, spacing: 16) {
-                AsyncImage(url: product.thumbnail) { phase in
-                    
-                    switch phase {
-                        
-                    case .empty:
-                        ProgressView()
-                    case .success(let image):
-                        image
-                            .resizable()
-                            .scaledToFit()
-                    case .failure:
-                        Image(systemName: "photo")
-                            .font(.largeTitle)
-                            .foregroundColor(.gray)
-                        
-                    @unknown default:
-                        EmptyView()
-                        
-                    }
-                    
-                }
-                .frame(maxWidth: .infinity)
-                .frame(height: 250)
-                
+
+                ProductImageCarousel(images: productImages)
+
                 Text(product.title)
-                Text(product.price,format: .currency(code: "USD"))
+
+                Text(
+                    product.price,
+                    format: .currency(code: "USD")
+                )
+
                 Image(systemName: "star.fill")
-                Text(product.rating,format: .number.precision(.fractionLength(1)))
-                
+
+                Text(
+                    product.rating,
+                    format: .number.precision(.fractionLength(1))
+                )
+
                 if let description = product.description {
                     Text(description)
                 }
                 
+                if !product.reviews.isEmpty {
+                    
+                    Text("Customer Reviews")
+                        .font(.headline)
+                        .padding(.top,8)
+                    
+                    ForEach(Array(product.reviews.enumerated()), id:\.offset){
+                        _, review in
+                        
+                        ProductReviewView(review: review)
+                    }
+                }
             }
         }
+        .padding(15)
     }
     
     private var emptyView: some View {
