@@ -27,6 +27,8 @@
 		3C15852530DA7ED00041B4B7 /* ProductImageCarousel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852430DA7ED00041B4B7 /* ProductImageCarousel.swift */; };
 		3C15852730DA7EE00041B4B7 /* ProductReviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852630DA7EE00041B4B7 /* ProductReviewView.swift */; };
 		3C15852930DA80CD0041B4B7 /* ProductDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */; };
+		3C17D02A30DAB63300A5D349 /* MockAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C17D02930DAB63300A5D349 /* MockAPIClient.swift */; };
+		3C17D02D30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C17D02C30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift */; };
 		3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */; };
 		3C66B05D30D957AE00593F76 /* ProducPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05C30D957AE00593F76 /* ProducPageTests.swift */; };
 		3C66B05F30D9590200593F76 /* ReviewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05E30D9590200593F76 /* ReviewModelTests.swift */; };
@@ -88,6 +90,8 @@
 		3C15852430DA7ED00041B4B7 /* ProductImageCarousel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductImageCarousel.swift; sourceTree = "<group>"; };
 		3C15852630DA7EE00041B4B7 /* ProductReviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductReviewView.swift; sourceTree = "<group>"; };
 		3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewModelTests.swift; sourceTree = "<group>"; };
+		3C17D02930DAB63300A5D349 /* MockAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAPIClient.swift; sourceTree = "<group>"; };
+		3C17D02C30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteProductRepositoryTests.swift; sourceTree = "<group>"; };
 		3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductMapperTests.swift; sourceTree = "<group>"; };
 		3C66B05C30D957AE00593F76 /* ProducPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProducPageTests.swift; sourceTree = "<group>"; };
 		3C66B05E30D9590200593F76 /* ReviewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModelTests.swift; sourceTree = "<group>"; };
@@ -217,6 +221,22 @@
 			path = ProductDetails;
 			sourceTree = "<group>";
 		};
+		3C17D02830DAB61A00A5D349 /* Mocks */ = {
+			isa = PBXGroup;
+			children = (
+				3C17D02930DAB63300A5D349 /* MockAPIClient.swift */,
+			);
+			path = Mocks;
+			sourceTree = "<group>";
+		};
+		3C17D02B30DADB1400A5D349 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				3C17D02C30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
 		3C81644030D931610010B078 /* Domain */ = {
 			isa = PBXGroup;
 			children = (
@@ -331,6 +351,8 @@
 		3CCA509930D918710014F7D3 /* ProductCatalogueTests */ = {
 			isa = PBXGroup;
 			children = (
+				3C17D02B30DADB1400A5D349 /* Repositories */,
+				3C17D02830DAB61A00A5D349 /* Mocks */,
 				3C128E9730D97AA9006A9B52 /* Networking */,
 				3C81645730D9332F0010B078 /* DTOs */,
 				3C81645430D9330D0010B078 /* Models */,
@@ -522,7 +544,9 @@
 				3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */,
 				3C81645930D933570010B078 /* ProductDTOTests.swift in Sources */,
 				3CC3131B30D95211003E2563 /* ProductListResponseDTOTests.swift in Sources */,
+				3C17D02A30DAB63300A5D349 /* MockAPIClient.swift in Sources */,
 				3C81645B30D9336F0010B078 /* ReviewDTOTests.swift in Sources */,
+				3C17D02D30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
