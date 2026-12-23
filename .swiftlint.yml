@@ -1,0 +1,72 @@
+
+# Directories excluded from linting
+excluded:
+  - DerivedData
+  - .build
+  - Pods
+  - Carthage
+
+# Additional rules that are not enabled by default
+opt_in_rules:
+  - force_unwrapping
+  - empty_count
+  - closure_spacing
+  - empty_string
+  - first_where
+  - redundant_nil_coalescing
+  - sorted_imports
+  - toggle_bool
+
+# Rules that should generate errors
+force_cast: error
+force_try: error
+
+# Force unwrapping
+force_unwrapping: warning
+
+# Type naming conventions
+type_name:
+  min_length: 3
+  max_length: 40
+
+# Variable and function naming
+identifier_name:
+  min_length: 2
+  max_length: 40
+  excluded:
+    - id
+    - URL
+
+# Line length
+line_length:
+  warning: 120
+  error: 200
+
+# Function complexity
+function_body_length:
+  warning: 50
+  error: 100
+
+# Type complexity
+type_body_length:
+  warning: 250
+  error: 350
+
+# File length
+file_length:
+  warning: 400
+  error: 600
+
+# Nesting depth
+nesting:
+  type_level:
+    warning: 2
+    error: 3
+
+# Switch statement complexity
+cyclomatic_complexity:
+  warning: 10
+  error: 20
+
+# Reporting format
+reporter: xcode
