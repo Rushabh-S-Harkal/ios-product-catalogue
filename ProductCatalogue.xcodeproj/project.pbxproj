@@ -42,6 +42,9 @@
 		3C81645630D933290010B078 /* ProductModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C81645530D933290010B078 /* ProductModelTests.swift */; };
 		3C81645930D933570010B078 /* ProductDTOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C81645830D933570010B078 /* ProductDTOTests.swift */; };
 		3C81645B30D9336F0010B078 /* ReviewDTOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C81645A30D9336F0010B078 /* ReviewDTOTests.swift */; };
+		3C8EB8BC30DBFB9C00582880 /* ProductRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8EB8BB30DBFB9C00582880 /* ProductRoute.swift */; };
+		3C8EB8BE30DBFBAE00582880 /* ProductCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8EB8BD30DBFBAE00582880 /* ProductCoordinator.swift */; };
+		3C8EB8C030DBFBBE00582880 /* ProductCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8EB8BF30DBFBBE00582880 /* ProductCoordinatorView.swift */; };
 		3CC3131B30D95211003E2563 /* ProductListResponseDTOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CC3131A30D95211003E2563 /* ProductListResponseDTOTests.swift */; };
 		3CCA508A30D9185E0014F7D3 /* ProductCatalogueApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCA508930D9185E0014F7D3 /* ProductCatalogueApp.swift */; };
 		3CCA508C30D9185E0014F7D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCA508B30D9185E0014F7D3 /* ContentView.swift */; };
@@ -105,6 +108,9 @@
 		3C81645530D933290010B078 /* ProductModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModelTests.swift; sourceTree = "<group>"; };
 		3C81645830D933570010B078 /* ProductDTOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDTOTests.swift; sourceTree = "<group>"; };
 		3C81645A30D9336F0010B078 /* ReviewDTOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDTOTests.swift; sourceTree = "<group>"; };
+		3C8EB8BB30DBFB9C00582880 /* ProductRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRoute.swift; sourceTree = "<group>"; };
+		3C8EB8BD30DBFBAE00582880 /* ProductCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCoordinator.swift; sourceTree = "<group>"; };
+		3C8EB8BF30DBFBBE00582880 /* ProductCoordinatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCoordinatorView.swift; sourceTree = "<group>"; };
 		3C92B0A830DBADFE006D5E75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		3CC3131A30D95211003E2563 /* ProductListResponseDTOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListResponseDTOTests.swift; sourceTree = "<group>"; };
 		3CCA508630D9185E0014F7D3 /* ProductCatalogue.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProductCatalogue.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -306,6 +312,16 @@
 			path = DTOs;
 			sourceTree = "<group>";
 		};
+		3C8EB8BA30DBFB8600582880 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				3C8EB8BB30DBFB9C00582880 /* ProductRoute.swift */,
+				3C8EB8BD30DBFBAE00582880 /* ProductCoordinator.swift */,
+				3C8EB8BF30DBFBBE00582880 /* ProductCoordinatorView.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
 		3C92B0A930DBAE14006D5E75 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -337,6 +353,7 @@
 		3CCA508830D9185E0014F7D3 /* ProductCatalogue */ = {
 			isa = PBXGroup;
 			children = (
+				3C8EB8BA30DBFB8600582880 /* Coordinator */,
 				3C92B0A830DBADFE006D5E75 /* Info.plist */,
 				3C128EA430D99779006A9B52 /* Features */,
 				3C128E8D30D97A28006A9B52 /* Core */,
@@ -473,7 +490,7 @@
 			);
 			mainGroup = 3CCA507D30D9185E0014F7D3;
 			packageReferences = (
-				3C92B0A130DBAA14006D5E75 /* XCRemoteSwiftPackageReference "SwiftLint" */,
+				3C8EB87B30DBE8D700582880 /* XCRemoteSwiftPackageReference "SwiftLint" */,
 			);
 			productRefGroup = 3CCA508730D9185E0014F7D3 /* Products */;
 			projectDirPath = "";
@@ -545,11 +562,14 @@
 				3C15852330DA7EB30041B4B7 /* ProductDetailState.swift in Sources */,
 				3C15852730DA7EE00041B4B7 /* ProductReviewView.swift in Sources */,
 				3C81644E30D932130010B078 /* ProductListResponseDTO.swift in Sources */,
+				3C8EB8BE30DBFBAE00582880 /* ProductCoordinator.swift in Sources */,
 				3C81645330D932520010B078 /* ProductMapper.swift in Sources */,
+				3C8EB8C030DBFBBE00582880 /* ProductCoordinatorView.swift in Sources */,
 				3C15852130DA7E9F0041B4B7 /* ProductDetailViewModel.swift in Sources */,
 				3C15852530DA7ED00041B4B7 /* ProductImageCarousel.swift in Sources */,
 				3CCA508C30D9185E0014F7D3 /* ContentView.swift in Sources */,
 				3C81645030D9322A0010B078 /* ReviewDTO.swift in Sources */,
+				3C8EB8BC30DBFB9C00582880 /* ProductRoute.swift in Sources */,
 				3CCA508A30D9185E0014F7D3 /* ProductCatalogueApp.swift in Sources */,
 				3C15851F30DA7E870041B4B7 /* ProductDetailView.swift in Sources */,
 				3C81644C30D931F10010B078 /* ProductDTO.swift in Sources */,
@@ -899,7 +919,7 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		3C92B0A130DBAA14006D5E75 /* XCRemoteSwiftPackageReference "SwiftLint" */ = {
+		3C8EB87B30DBE8D700582880 /* XCRemoteSwiftPackageReference "SwiftLint" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/realm/SwiftLint";
 			requirement = {

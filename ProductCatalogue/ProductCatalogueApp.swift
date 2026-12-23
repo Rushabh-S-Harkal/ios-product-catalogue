@@ -16,7 +16,7 @@ struct ProductCatalogueApp: App {
     }
     var body: some Scene {
         WindowGroup {
-           ProductListView(repository: repository)
+            ProductCoordinatorView(repository: repository)
         }
     }
 }

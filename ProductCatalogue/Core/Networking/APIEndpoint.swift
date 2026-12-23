@@ -17,7 +17,7 @@ enum APIEndpoint {
         delay: Int?
     )
     private var baseUrl: String {
-        "https://dummyjsoncom"
+        "https://dummyjson.com"
     }
     private var path: String {
         switch self {

@@ -9,13 +9,14 @@ import Foundation
 import SwiftUI
 struct ProductListView: View {
     @StateObject private var viewmodel: ProductListViewModel
-    private let repository: any ProductRepository
-    init(repository: any ProductRepository) {
-        self.repository = repository
+    let onProductSelected: (Int) -> Void
+    init(repository: any ProductRepository,
+         onProductSelected: @escaping (Int) -> Void
+    ) {
+        self.onProductSelected = onProductSelected
         _viewmodel = StateObject(wrappedValue: ProductListViewModel(repository: repository))
     }
     var body: some View {
-        NavigationStack {
             Group {
                 switch viewmodel.state {
                 case .idle, .loading:
@@ -29,7 +30,6 @@ struct ProductListView: View {
                 }
             }
             .navigationTitle("Product Catalogue")
-        }
         .task {
             await viewmodel.loadProducts()
         }
@@ -40,8 +40,8 @@ struct ProductListView: View {
 
             ForEach(viewmodel.products) { product in
 
-                NavigationLink {
-                    ProductDetailView(productID: product.id, repository: repository)
+                Button {
+                    onProductSelected(product.id)
                 } label: {
                     ProductRowView(product: product)
                 }
