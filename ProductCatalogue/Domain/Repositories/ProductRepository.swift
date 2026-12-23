@@ -7,8 +7,7 @@
 
 import Foundation
 
-protocol ProductRepository: Sendable{
-    func fetchProducts(limit: Int,skip:Int) async throws -> ProductPage
-    
-    func fetchProduct(id:Int) async throws -> Product
+protocol ProductRepository: Sendable {
+    func fetchProducts(limit: Int, skip: Int) async throws -> ProductPage
+    func fetchProduct(id: Int) async throws -> Product
 }

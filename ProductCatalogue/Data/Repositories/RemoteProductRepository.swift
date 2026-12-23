@@ -6,13 +6,11 @@
 //
 
 import Foundation
-final class RemoteProductRepository : ProductRepository{
-    private let apiClient : any APIclient
-    
-    init(apiClient: any APIclient){
+final class RemoteProductRepository: ProductRepository {
+    private let apiClient: any APIclient
+    init(apiClient: any APIclient) {
         self.apiClient = apiClient
     }
-    
     func fetchProducts(limit: Int, skip: Int) async throws -> ProductPage {
         let response = try await apiClient.request(
             .products(
@@ -22,10 +20,8 @@ final class RemoteProductRepository : ProductRepository{
             ),
             as: ProductListResponseDTO.self
         )
-        
         return response.toDomain()
     }
-    
     func fetchProduct(id: Int) async throws -> Product {
         let response = try await
         apiClient.request(

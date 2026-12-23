@@ -12,7 +12,6 @@ import XCTest
 
 final class ReviewDTOTests: XCTestCase {
     func testReviewDecoding() throws {
-        
         let json = """
 {
 "rating":4,
@@ -23,11 +22,8 @@ final class ReviewDTOTests: XCTestCase {
 }
 """
         let data = Data(json.utf8)
-        
         let decoder = JSONDecoder()
-        
         let review = try decoder.decode(ReviewDTO.self, from: data)
-        
         XCTAssertEqual(review.comment, "Very good")
         XCTAssertEqual(review.date, "2025-04-30T09:41:02:053Z")
         XCTAssertEqual(review.reviewerName, "John Doe")

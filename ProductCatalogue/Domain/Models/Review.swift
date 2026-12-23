@@ -7,9 +7,9 @@
 
 import Foundation
 
-struct Review: Equatable,Sendable {
-    let reviewerName : String
+struct Review: Equatable, Sendable {
+    let reviewerName: String
     let rating: Int
     let comments: String
-    let date:Date?
+    let date: Date?
 }
