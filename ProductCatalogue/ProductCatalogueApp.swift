@@ -12,11 +12,16 @@ struct ProductCatalogueApp: App {
     private let repository: any ProductRepository
     init() {
         let apiClient = URLSessionAPIClient()
-        repository = RemoteProductRepository(apiClient: apiClient)
+        repository =
+        RemoteProductRepository(
+            apiClient: apiClient
+        )
     }
     var body: some Scene {
         WindowGroup {
-            ProductCoordinatorView(repository: repository)
+            ProductCoordinatorView(
+                repository: repository
+            )
         }
     }
 }

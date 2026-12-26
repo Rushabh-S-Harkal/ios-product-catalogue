@@ -16,13 +16,16 @@ opt_in_rules:
   - redundant_nil_coalescing
   - sorted_imports
   - toggle_bool
+  - multiline_parameters
+  - multiline_arguments
 
 # Rules that should generate errors
 force_cast: error
 force_try: error
 
 # Force unwrapping
-force_unwrapping: warning
+force_unwrapping:
+  severity: warning
 
 # Type naming conventions
 type_name:
@@ -68,5 +71,19 @@ cyclomatic_complexity:
   warning: 10
   error: 20
 
+# Multiline formatting
+vertical_parameter_alignment:
+  severity: warning
+
+multiline_arguments:
+  severity: warning
+
+multiline_parameters:
+  severity: warning
+
+vertical_whitespace:
+  severity: warning
+
 # Reporting format
 reporter: xcode
+

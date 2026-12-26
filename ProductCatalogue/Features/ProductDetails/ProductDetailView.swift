@@ -10,14 +10,10 @@ import SwiftUI
 
 struct ProductDetailView: View {
     @StateObject private var viewModel: ProductDetailViewModel
-    init(productID: Int,
-         repository: any ProductRepository
+    init(viewModel: @autoclosure @escaping () -> ProductDetailViewModel
     ) {
         _viewModel = StateObject(
-            wrappedValue: ProductDetailViewModel(
-                productID: productID,
-                repository: repository
-            )
+            wrappedValue: viewModel()
         )
     }
     var body: some View {

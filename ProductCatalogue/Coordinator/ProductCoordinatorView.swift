@@ -11,21 +11,25 @@ import SwiftUI
 @MainActor
 struct ProductCoordinatorView: View {
     @StateObject private var coordinator = ProductCoordinator()
-    private let repository: any ProductRepository
+    private let factory: ProductFactory
     init(repository: any ProductRepository) {
-        self.repository = repository
+        self.factory = ProductFactory(repository: repository)
     }
     var body: some View {
         NavigationStack(path: $coordinator.path) {
-            ProductListView(repository: repository,
-                            onProductSelected: { productID in
-                coordinator.showProductDetail(id: productID)
+            factory.makeProductListView { productID in
+                coordinator.showProductDetail(
+                    id: productID
+                )
             }
-            )
-            .navigationDestination(for: ProductRoute.self) { route in
+            .navigationDestination(
+                for: ProductRoute.self
+            ) { route in
                 switch route {
-                case .productDetails(let id):
-                    ProductDetailView(productID: id, repository: repository)
+                case .productDetails(let productID):
+                    factory.makeProductDetailView(
+                        productID: productID
+                    )
                 }
             }
         }

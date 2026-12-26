@@ -10,11 +10,13 @@ import SwiftUI
 struct ProductListView: View {
     @StateObject private var viewmodel: ProductListViewModel
     let onProductSelected: (Int) -> Void
-    init(repository: any ProductRepository,
-         onProductSelected: @escaping (Int) -> Void
+    init(
+    viewModel: @autoclosure @escaping () -> ProductListViewModel, onProductSelected: @escaping (Int) -> Void
     ) {
         self.onProductSelected = onProductSelected
-        _viewmodel = StateObject(wrappedValue: ProductListViewModel(repository: repository))
+        _viewmodel = StateObject(
+            wrappedValue: viewModel()
+        )
     }
     var body: some View {
             Group {
