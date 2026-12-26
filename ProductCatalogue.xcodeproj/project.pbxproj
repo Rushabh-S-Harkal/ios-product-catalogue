@@ -29,6 +29,7 @@
 		3C15852930DA80CD0041B4B7 /* ProductDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */; };
 		3C17D02A30DAB63300A5D349 /* MockAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C17D02930DAB63300A5D349 /* MockAPIClient.swift */; };
 		3C17D02D30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C17D02C30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift */; };
+		3C3ED61A30E00D4200AC4F29 /* ProductFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C3ED61930E00D4200AC4F29 /* ProductFactory.swift */; };
 		3C637D6530D967ED00CEA794 /* ProductMapperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */; };
 		3C66B05D30D957AE00593F76 /* ProducPageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05C30D957AE00593F76 /* ProducPageTests.swift */; };
 		3C66B05F30D9590200593F76 /* ReviewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C66B05E30D9590200593F76 /* ReviewModelTests.swift */; };
@@ -42,6 +43,9 @@
 		3C81645630D933290010B078 /* ProductModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C81645530D933290010B078 /* ProductModelTests.swift */; };
 		3C81645930D933570010B078 /* ProductDTOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C81645830D933570010B078 /* ProductDTOTests.swift */; };
 		3C81645B30D9336F0010B078 /* ReviewDTOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C81645A30D9336F0010B078 /* ReviewDTOTests.swift */; };
+		3C8EB8BC30DBFB9C00582880 /* ProductRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8EB8BB30DBFB9C00582880 /* ProductRoute.swift */; };
+		3C8EB8BE30DBFBAE00582880 /* ProductCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8EB8BD30DBFBAE00582880 /* ProductCoordinator.swift */; };
+		3C8EB8C030DBFBBE00582880 /* ProductCoordinatorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C8EB8BF30DBFBBE00582880 /* ProductCoordinatorView.swift */; };
 		3CC3131B30D95211003E2563 /* ProductListResponseDTOTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CC3131A30D95211003E2563 /* ProductListResponseDTOTests.swift */; };
 		3CCA508A30D9185E0014F7D3 /* ProductCatalogueApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCA508930D9185E0014F7D3 /* ProductCatalogueApp.swift */; };
 		3CCA508C30D9185E0014F7D3 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CCA508B30D9185E0014F7D3 /* ContentView.swift */; };
@@ -92,6 +96,7 @@
 		3C15852830DA80CD0041B4B7 /* ProductDetailViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewModelTests.swift; sourceTree = "<group>"; };
 		3C17D02930DAB63300A5D349 /* MockAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockAPIClient.swift; sourceTree = "<group>"; };
 		3C17D02C30DADB4A00A5D349 /* RemoteProductRepositoryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteProductRepositoryTests.swift; sourceTree = "<group>"; };
+		3C3ED61930E00D4200AC4F29 /* ProductFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductFactory.swift; sourceTree = "<group>"; };
 		3C637D6430D967ED00CEA794 /* ProductMapperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductMapperTests.swift; sourceTree = "<group>"; };
 		3C66B05C30D957AE00593F76 /* ProducPageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProducPageTests.swift; sourceTree = "<group>"; };
 		3C66B05E30D9590200593F76 /* ReviewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewModelTests.swift; sourceTree = "<group>"; };
@@ -105,6 +110,10 @@
 		3C81645530D933290010B078 /* ProductModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductModelTests.swift; sourceTree = "<group>"; };
 		3C81645830D933570010B078 /* ProductDTOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDTOTests.swift; sourceTree = "<group>"; };
 		3C81645A30D9336F0010B078 /* ReviewDTOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDTOTests.swift; sourceTree = "<group>"; };
+		3C8EB8BB30DBFB9C00582880 /* ProductRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductRoute.swift; sourceTree = "<group>"; };
+		3C8EB8BD30DBFBAE00582880 /* ProductCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCoordinator.swift; sourceTree = "<group>"; };
+		3C8EB8BF30DBFBBE00582880 /* ProductCoordinatorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCoordinatorView.swift; sourceTree = "<group>"; };
+		3C92B0A830DBADFE006D5E75 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		3CC3131A30D95211003E2563 /* ProductListResponseDTOTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductListResponseDTOTests.swift; sourceTree = "<group>"; };
 		3CCA508630D9185E0014F7D3 /* ProductCatalogue.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ProductCatalogue.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3CCA508930D9185E0014F7D3 /* ProductCatalogueApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductCatalogueApp.swift; sourceTree = "<group>"; };
@@ -237,6 +246,14 @@
 			path = Repositories;
 			sourceTree = "<group>";
 		};
+		3C3ED61830E00D2000AC4F29 /* Factory */ = {
+			isa = PBXGroup;
+			children = (
+				3C3ED61930E00D4200AC4F29 /* ProductFactory.swift */,
+			);
+			path = Factory;
+			sourceTree = "<group>";
+		};
 		3C81644030D931610010B078 /* Domain */ = {
 			isa = PBXGroup;
 			children = (
@@ -305,6 +322,23 @@
 			path = DTOs;
 			sourceTree = "<group>";
 		};
+		3C8EB8BA30DBFB8600582880 /* Coordinator */ = {
+			isa = PBXGroup;
+			children = (
+				3C8EB8BB30DBFB9C00582880 /* ProductRoute.swift */,
+				3C8EB8BD30DBFBAE00582880 /* ProductCoordinator.swift */,
+				3C8EB8BF30DBFBBE00582880 /* ProductCoordinatorView.swift */,
+			);
+			path = Coordinator;
+			sourceTree = "<group>";
+		};
+		3C92B0A930DBAE14006D5E75 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		3CCA507D30D9185E0014F7D3 = {
 			isa = PBXGroup;
 			children = (
@@ -312,6 +346,7 @@
 				3CCA509930D918710014F7D3 /* ProductCatalogueTests */,
 				3CCA50A330D918710014F7D3 /* ProductCatalogueUITests */,
 				3CCA508730D9185E0014F7D3 /* Products */,
+				3C92B0A930DBAE14006D5E75 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -328,6 +363,9 @@
 		3CCA508830D9185E0014F7D3 /* ProductCatalogue */ = {
 			isa = PBXGroup;
 			children = (
+				3C3ED61830E00D2000AC4F29 /* Factory */,
+				3C8EB8BA30DBFB8600582880 /* Coordinator */,
+				3C92B0A830DBADFE006D5E75 /* Info.plist */,
 				3C128EA430D99779006A9B52 /* Features */,
 				3C128E8D30D97A28006A9B52 /* Core */,
 				3C81644130D931690010B078 /* Data */,
@@ -381,12 +419,15 @@
 				3CCA508230D9185E0014F7D3 /* Sources */,
 				3CCA508330D9185E0014F7D3 /* Frameworks */,
 				3CCA508430D9185E0014F7D3 /* Resources */,
+				3C1D4D0B30DBBE95000EB955 /* SwiftLint */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = ProductCatalogue;
+			packageProductDependencies = (
+			);
 			productName = ProductCatalogue;
 			productReference = 3CCA508630D9185E0014F7D3 /* ProductCatalogue.app */;
 			productType = "com.apple.product-type.application";
@@ -459,6 +500,9 @@
 				Base,
 			);
 			mainGroup = 3CCA507D30D9185E0014F7D3;
+			packageReferences = (
+				3C8EB87B30DBE8D700582880 /* XCRemoteSwiftPackageReference "SwiftLint" */,
+			);
 			productRefGroup = 3CCA508730D9185E0014F7D3 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -496,6 +540,28 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		3C1D4D0B30DBBE95000EB955 /* SwiftLint */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = SwiftLint;
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "SWIFTLINT=\"${BUILD_DIR%/Build/*}/SourcePackages/artifacts/swiftlint/SwiftLintBinary.artifactbundle/swiftlint-0.52.4-macos/bin/swiftlint\"\n\nif [ -x \"$SWIFTLINT\" ]; then\n    \"$SWIFTLINT\" lint \\\n    --config \"${SRCROOT}/.swiftlint.yml\" \\\n    --quiet\nelse\n    echo \"error: SwiftLint executable not found\"\n    exit 1\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		3CCA508230D9185E0014F7D3 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -507,11 +573,15 @@
 				3C15852330DA7EB30041B4B7 /* ProductDetailState.swift in Sources */,
 				3C15852730DA7EE00041B4B7 /* ProductReviewView.swift in Sources */,
 				3C81644E30D932130010B078 /* ProductListResponseDTO.swift in Sources */,
+				3C8EB8BE30DBFBAE00582880 /* ProductCoordinator.swift in Sources */,
 				3C81645330D932520010B078 /* ProductMapper.swift in Sources */,
+				3C8EB8C030DBFBBE00582880 /* ProductCoordinatorView.swift in Sources */,
 				3C15852130DA7E9F0041B4B7 /* ProductDetailViewModel.swift in Sources */,
+				3C3ED61A30E00D4200AC4F29 /* ProductFactory.swift in Sources */,
 				3C15852530DA7ED00041B4B7 /* ProductImageCarousel.swift in Sources */,
 				3CCA508C30D9185E0014F7D3 /* ContentView.swift in Sources */,
 				3C81645030D9322A0010B078 /* ReviewDTO.swift in Sources */,
+				3C8EB8BC30DBFB9C00582880 /* ProductRoute.swift in Sources */,
 				3CCA508A30D9185E0014F7D3 /* ProductCatalogueApp.swift in Sources */,
 				3C15851F30DA7E870041B4B7 /* ProductDetailView.swift in Sources */,
 				3C81644C30D931F10010B078 /* ProductDTO.swift in Sources */,
@@ -699,6 +769,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"ProductCatalogue/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ProductCatalogue/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -727,6 +798,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"ProductCatalogue/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ProductCatalogue/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -857,6 +929,17 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3C8EB87B30DBE8D700582880 /* XCRemoteSwiftPackageReference "SwiftLint" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/SwiftLint";
+			requirement = {
+				kind = exactVersion;
+				version = 0.52.4;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
 	};
 	rootObject = 3CCA507E30D9185E0014F7D3 /* Project object */;
 }

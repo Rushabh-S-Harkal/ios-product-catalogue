@@ -10,10 +10,8 @@ import XCTest
 
 @testable import ProductCatalogue
 
-final class ProductDTOTests:XCTestCase {
-    
+final class ProductDTOTests: XCTestCase {
     func testProductDecoding() throws {
-        
         let json = """
         {
             "id": 1,
@@ -41,25 +39,16 @@ final class ProductDTOTests:XCTestCase {
         ]
         }
         """
-        
         let data = Data(json.utf8)
         let decoder = JSONDecoder()
         let product = try decoder.decode(ProductDTO.self, from: data)
-        
         XCTAssertEqual(product.id, 1)
-        
         XCTAssertEqual(product.title, "iPhone")
-        
         XCTAssertEqual(product.price, 130000)
-        
         XCTAssertEqual(product.images?.count, 0)
-        
         let reviews = try XCTUnwrap(product.reviews)
-        
         XCTAssertEqual(reviews.count, 2)
-        
         XCTAssertEqual(reviews[0].reviewerName, "John Doe")
-        
         XCTAssertEqual(reviews[1].reviewerName, "Rushabh Harkal")
     }
 }

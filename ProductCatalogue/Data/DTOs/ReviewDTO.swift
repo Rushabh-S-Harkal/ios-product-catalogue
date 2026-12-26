@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct ReviewDTO: Decodable,Sendable {
+struct ReviewDTO: Decodable, Sendable {
     let rating: Int
     let comment: String
     let date: String

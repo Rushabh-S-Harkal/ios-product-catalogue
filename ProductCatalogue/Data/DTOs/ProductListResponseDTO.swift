@@ -7,10 +7,9 @@
 
 import Foundation
 
-struct ProductListResponseDTO: Decodable,Sendable {
+struct ProductListResponseDTO: Decodable, Sendable {
     let products: [ProductDTO]
     let total: Int
     let skip: Int
     let limit: Int
 }
-

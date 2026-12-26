@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct ProductPage:Equatable,Sendable {
+struct ProductPage: Equatable, Sendable {
     let products: [Product]
     let total: Int
     let skip: Int

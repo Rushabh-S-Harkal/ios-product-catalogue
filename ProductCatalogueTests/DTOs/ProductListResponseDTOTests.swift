@@ -6,12 +6,11 @@
 //
 
 import Foundation
-import XCTest
 @testable import ProductCatalogue
+import XCTest
 
-final class ProductListResponseTests: XCTestCase{
-    
-    func testProductListResponseDecoding() throws{
+final class ProductListResponseTests: XCTestCase {
+    func testProductListResponseDecoding() throws {
         let json = """
 {
 "products": [
@@ -36,11 +35,8 @@ final class ProductListResponseTests: XCTestCase{
 }
 """
         let data = Data(json.utf8)
-        
         let decoder = JSONDecoder()
-        
         let response = try decoder.decode(ProductListResponseDTO.self, from: data)
-        
         XCTAssertEqual(response.skip, 0)
         XCTAssertEqual(response.limit, 20)
         XCTAssertEqual(response.total, 100)

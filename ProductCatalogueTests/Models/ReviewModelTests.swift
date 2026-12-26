@@ -6,11 +6,10 @@
 //
 
 import Foundation
-import XCTest
 @testable import ProductCatalogue
+import XCTest
 
 final class ReviewModelTests: XCTestCase {
-    
     func testRevuewCreation() {
         let review = Review(reviewerName: "Rushabh", rating: 5, comments: "Very Good", date: nil)
         XCTAssertEqual(review.reviewerName, "Rushabh")

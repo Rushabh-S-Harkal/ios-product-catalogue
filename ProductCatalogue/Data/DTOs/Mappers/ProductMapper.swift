@@ -16,35 +16,38 @@ extension ReviewDTO {
             .withInternetDateTime,
             .withFractionalSeconds
         ]
-        
         let reviewDate =  formatter.date(from: date)
-        
         return Review(reviewerName: reviewerName, rating: rating, comments: comment, date: reviewDate)
     }
 }
 
-//Mark: - Product mapping
+// MARK: - Product mapping
 
 extension ProductDTO {
     func toDomain() -> Product {
-        let imageURLs = (images ?? []).compactMap{
+        let imageURLs = (images ?? []).compactMap {
             URL(string: $0)
         }
-        
-        let productReview = (reviews ?? []).map{
+        let productReview = (reviews ?? []).map {
             $0.toDomain()
         }
-        
-        return Product(id: id, title: title, price: price, rating: rating, thumbnail: URL(string: thumbnail), description: description, image: imageURLs, reviews: productReview)
+        return Product(
+            id: id,
+            title: title,
+            price: price,
+            rating: rating,
+            thumbnail: URL(string: thumbnail),
+            description: description,
+            image: imageURLs,
+            reviews: productReview)
     }
 }
 
-//Mark: - Product Page Mapping
+// MARK: - Product Page Mapping
 
 extension ProductListResponseDTO {
     func toDomain() -> ProductPage {
-        
-        let domainProducts = products.map{
+        let domainProducts = products.map {
             $0.toDomain()
         }
         return ProductPage(products: domainProducts, total: total, skip: skip, limit: limit)

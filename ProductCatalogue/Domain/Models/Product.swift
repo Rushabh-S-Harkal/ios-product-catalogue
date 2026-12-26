@@ -7,13 +7,13 @@
 
 import Foundation
 
-struct Product: Identifiable,Equatable,Sendable {
+struct Product: Identifiable, Equatable, Sendable {
     let id: Int
     let title: String
-    let price:Double
-    let rating:Double
-    let thumbnail:URL?
-    let description:String?
-    let image:[URL]
-    let reviews:[Review]
+    let price: Double
+    let rating: Double
+    let thumbnail: URL?
+    let description: String?
+    let image: [URL]
+    let reviews: [Review]
 }

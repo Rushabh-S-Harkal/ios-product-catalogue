@@ -6,7 +6,7 @@
 //
 
 import Foundation
-enum ProductDetailState: Equatable{
+enum ProductDetailState: Equatable {
     case idle
     case loading
     case loaded

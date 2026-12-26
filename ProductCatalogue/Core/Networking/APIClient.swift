@@ -8,5 +8,5 @@
 import Foundation
 
 protocol APIclient: Sendable {
-    func request<T:Decodable & Sendable>(_ endpoint:APIEndpoint,as type: T.Type) async throws -> T
+    func request<T: Decodable & Sendable>(_ endpoint: APIEndpoint, as type: T.Type) async throws -> T
 }

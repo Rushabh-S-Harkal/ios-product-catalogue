@@ -6,11 +6,10 @@
 //
 
 import Foundation
-import XCTest
 @testable import ProductCatalogue
+import XCTest
 
 final class ProductMapperTests: XCTestCase {
-    
     func testReviewMapping() throws {
         let json = """
 {
@@ -21,19 +20,12 @@ final class ProductMapperTests: XCTestCase {
 "reviewerEmail":"rushabh@example.com"
 }
 """
-        
         let dto = try JSONDecoder().decode(ReviewDTO.self, from: Data(json.utf8))
-        
         let review = dto.toDomain()
-        
         XCTAssertEqual(review.reviewerName, "Rushabh")
-        
     }
-    
-    //Mark: - Product Mapping
-    
+    // MARK: - Product Mapping
     func testProductMappingWithReviews() throws {
-        
         let json = """
         {
         "id":1,
@@ -56,22 +48,14 @@ final class ProductMapperTests: XCTestCase {
         ]
         }
         """
-        
         let dto = try JSONDecoder().decode(ProductDTO.self, from: Data(json.utf8))
-        
         let product = dto.toDomain()
-        
         XCTAssertEqual(product.id, 1)
-        
         XCTAssertEqual(product.title, "iPhone")
-        
         XCTAssertEqual(product.reviews.first?.reviewerName, "Rushabh")
-        
-        XCTAssertEqual(product.thumbnail,URL(string: "https://example.com/iphone.jpg"))
+        XCTAssertEqual(product.thumbnail, URL(string: "https://example.com/iphone.jpg"))
     }
-    
-    //Mark: - Product Page Mapping
-    
+    // MARK: - Product Page Mapping
     func testProductPageMapping() throws {
         let json = """
 {
@@ -89,14 +73,10 @@ final class ProductMapperTests: XCTestCase {
 "limit":20
     }
 """
-        
         let dto = try JSONDecoder().decode(ProductListResponseDTO.self, from: Data(json.utf8))
         let page = dto.toDomain()
-        
         XCTAssertEqual(page.products.count, 1)
-        
         XCTAssertEqual(page.products.first?.id, 1)
-        
         XCTAssertEqual(page.total, 100)
     }
 }
